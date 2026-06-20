@@ -29,4 +29,4 @@ def recommend(movie_name):
         print(df.iloc[movie[0]]["title"])
 
 # Test
-recommend("Batman")
+recommend("Karuppu")
